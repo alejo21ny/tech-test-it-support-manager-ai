@@ -1,0 +1,17 @@
+name,email,department,role,status,departure_date
+Ana Reyes,ana.reyes@twinhearth.com,Leadership,Studio Lead,active,
+Marcus Liu,marcus.liu@twinhearth.com,Art,Art Director,active,
+Priya Nair,priya.nair@twinhearth.com,Engineering,Lead Engineer,active,
+Tom Becker,tom.becker@twinhearth.com,Engineering,Gameplay Engineer,active,
+Sofia Marin,sofia.marin@twinhearth.com,Production,Producer,active,
+Jonas Vidic,jonas.vidic@twinhearth.com,Audio,Sound Designer,active,
+Lena Hoffmann,lena.hoffmann@twinhearth.com,Art,3D Artist,active,
+Diego Santos,diego.santos@twinhearth.com,Engineering,Backend Engineer,active,
+Yuki Tanaka,yuki.tanaka@twinhearth.com,Design,Game Designer,active,
+Emma Clarke,emma.clarke@twinhearth.com,Marketing,Marketing Manager,active,
+Raj Patel,raj.patel@twinhearth.com,QA,QA Lead,active,
+Nora Webb,nora.webb@twinhearth.com,Marketing,Community Manager,active,
+Mia Rossi,mia.rossi@twinhearth.com,Operations,Finance & Ops,active,
+Carlos Mendez,carlos.mendez@twinhearth.com,Engineering,Engineer,departed,2026-03-15
+Hannah Kim,hannah.kim@twinhearth.com,Art,Artist,departed,2026-01-20
+Oliver Grant,oliver.grant@twinhearth.com,Production,Producer,departed,2025-11-30

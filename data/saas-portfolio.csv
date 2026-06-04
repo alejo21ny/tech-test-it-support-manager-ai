@@ -1,0 +1,18 @@
+app,owner,seats_total,seats_used,monthly_cost_usd,renewal_date,sso_enabled
+Google Workspace,mia.rossi@twinhearth.com,45,40,540,2026-12-01,yes
+Slack,ana.reyes@twinhearth.com,40,38,290,2026-07-15,yes
+slack,n/a,10,0,72,,no
+Unity Pro,priya.nair@twinhearth.com,12,6,2040,2026-06-20,no
+Adobe Creative Cloud,marcus.liu@twinhearth.com,10,4,600,2026-09-01,yes
+Figma,marcus.liu@twinhearth.com,20,9,300,2026-08-10,yes
+GitHub,priya.nair@twinhearth.com,25,22,525,2026-10-05,yes
+Jira,sofia.marin@twinhearth.com,30,14,225,2026-06-12,yes
+Linear,sofia.marin@twinhearth.com,25,20,200,2026-11-01,no
+Notion,ana.reyes@twinhearth.com,40,35,400,2026-07-01,no
+1Password,mia.rossi@twinhearth.com,40,38,320,2026-08-20,yes
+Zoom,mia.rossi@twinhearth.com,15,3,225,2026-06-25,yes
+Perforce Helix Core,priya.nair@twinhearth.com,20,16,400,2026-12-15,no
+Discord Nitro,nora.webb@twinhearth.com,5,5,50,2026-07-30,no
+Miro,yuki.tanaka@twinhearth.com,15,6,120,2026-06-18,no
+AWS,diego.santos@twinhearth.com,,,1800,,yes
+HubSpot,emma.clarke@twinhearth.com,5,2,450,2026-09-15,yes
