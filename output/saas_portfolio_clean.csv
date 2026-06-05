@@ -1,0 +1,17 @@
+app,owner,seats_total,seats_used_source,actual_access_count,active_access_count,departed_access_count,unused_seats_source,monthly_cost_usd,annual_cost_usd,cost_per_seat_usd,estimated_unused_seat_savings_monthly_usd,renewal_date,sso_enabled,duplicate_records,duplicate_monthly_cost_usd,criticality,recommendation,notes
+1Password,mia.rossi@twinhearth.com,40,38,14,13,1,2,320.00,3840.00,8.00,16.00,2026-08-20,yes,0,0.00,Critical,Renew only after right-sizing unused seats,1 departed account(s) still have access
+AWS,diego.santos@twinhearth.com,,,2,2,0,,1800.00,21600.00,,,TBD,yes,0,0.00,Critical,"Keep, but add owner review, tagging, budget alerts, and monthly cost reporting",Missing renewal date; Non-seat-based or missing seat count
+Adobe Creative Cloud,marcus.liu@twinhearth.com,10,4,5,4,1,6,600.00,7200.00,60.00,360.00,2026-09-01,yes,0,0.00,Medium,Renew only after right-sizing unused seats,1 departed account(s) still have access
+Discord Nitro,nora.webb@twinhearth.com,5,5,1,1,0,0,50.00,600.00,10.00,0.00,2026-07-30,no,0,0.00,Low,Keep and review quarterly,SSO not enabled
+Figma,marcus.liu@twinhearth.com,20,9,7,6,1,11,300.00,3600.00,15.00,165.00,2026-08-10,yes,0,0.00,Medium,Renew only after right-sizing unused seats,1 departed account(s) still have access
+GitHub,priya.nair@twinhearth.com,25,22,5,4,1,3,525.00,6300.00,21.00,63.00,2026-10-05,yes,0,0.00,Critical,Renew only after right-sizing unused seats,1 departed account(s) still have access
+Google Workspace,mia.rossi@twinhearth.com,45,40,16,13,3,5,540.00,6480.00,12.00,60.00,2026-12-01,yes,0,0.00,High,Renew only after right-sizing unused seats,3 departed account(s) still have access
+HubSpot,emma.clarke@twinhearth.com,5,2,2,2,0,3,450.00,5400.00,90.00,270.00,2026-09-15,yes,0,0.00,Medium,Renew only after right-sizing unused seats,
+Jira,sofia.marin@twinhearth.com,30,14,4,3,1,16,225.00,2700.00,7.50,120.00,2026-06-12,yes,0,0.00,High,Renew only after right-sizing unused seats,1 departed account(s) still have access
+Linear,sofia.marin@twinhearth.com,25,20,5,4,1,5,200.00,2400.00,8.00,40.00,2026-11-01,no,0,0.00,Medium,Renew only after right-sizing unused seats,1 departed account(s) still have access; SSO not enabled
+Miro,yuki.tanaka@twinhearth.com,15,6,4,4,0,9,120.00,1440.00,8.00,72.00,2026-06-18,no,0,0.00,Low,"Keep, but reduce unused seats at the next renewal",SSO not enabled
+Notion,ana.reyes@twinhearth.com,40,35,16,13,3,5,400.00,4800.00,10.00,50.00,2026-07-01,no,0,0.00,High,Keep only with SSO/MFA remediation and a formal access review,3 departed account(s) still have access; SSO not enabled
+Perforce Helix Core,priya.nair@twinhearth.com,20,16,6,5,1,4,400.00,4800.00,20.00,80.00,2026-12-15,no,0,0.00,Critical,Keep only with SSO/MFA remediation and a formal access review,1 departed account(s) still have access; SSO not enabled
+Slack,ana.reyes@twinhearth.com,40,38,16,13,3,2,290.00,3480.00,7.25,14.50,2026-07-15,yes,1,72.00,Medium,Keep the primary subscription and cancel the duplicate after billing validation,"1 duplicate raw record(s), $72.00/mo duplicate spend; 3 departed account(s) still have access"
+Unity Pro,priya.nair@twinhearth.com,12,6,4,3,1,6,2040.00,24480.00,170.00,1020.00,2026-06-20,no,0,0.00,High,Keep only with SSO/MFA remediation and a formal access review,1 departed account(s) still have access; SSO not enabled
+Zoom,mia.rossi@twinhearth.com,15,3,3,3,0,12,225.00,2700.00,15.00,180.00,2026-06-25,yes,0,0.00,Medium,Renew only after right-sizing unused seats,
